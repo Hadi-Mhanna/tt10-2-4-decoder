@@ -19,3 +19,27 @@ To test, run each possible combination of inputs and see if the respective outpu
 
 None
 
+## Pinout
+### Inputs
+| Pin | Name |
+|---------|------|
+| ui[0] | A |
+| ui[1] | B |
+| ui[2] | E (enable) |
+| ui[3] | |
+| ui[4] | |
+| ui[5] | |
+| ui[6] | |
+| ui[7] | |
+
+### Outputs
+| Pin | Name |
+|---------|------|
+| uo[0] | D[0] |
+| uo[1] | D[1] |
+| uo[2] | D[2] |
+| uo[3] | D[3] |
+| uo[4] | |
+| uo[5] | |
+| uo[6] | |
+| uo[7] | |
