@@ -9,12 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Consists of 4 AND gates. 2 inputs as well as an enable input, when the enable is on the output is decided from 4 options based on the combination present in the 2 inputs.
 
 ## How to test
 
-Explain how to use your project
+To test, run each possible combination of inputs and see if the respective output appears.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None
+
